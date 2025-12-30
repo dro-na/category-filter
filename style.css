@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: arial;
+}
+body {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  padding: 0.5em;
+  color: rgba(255, 255, 255);
+}
+
+.filter-nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 1em;
+  flex-wrap: wrap;
+  margin-bottom: 2em;
+}
+
+.filter-nav > button {
+  background: none;
+  padding: 15px 40px;
+  border-radius: 40px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: bolder;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-nav > button:hover {
+  transform: translateY(-2px);
+}
+
+.filter-nav > button:active {
+  border-color: transparent;
+}
+
+.filter-btn.red {
+  color: red;
+}
+.filter-btn.red.active {
+  background: #ff4444;
+  color: #fff;
+}
+
+.filter-btn.blue {
+  color: blue;
+}
+.filter-btn.blue.active {
+  background-color: blue;
+  color: white;
+}
+
+.filter-btn.green {
+  color: green;
+}
+.filter-btn.green.active {
+  background-color: green;
+  color: white;
+}
+
+.filter-btn.purple {
+  color: purple;
+}
+.filter-btn.purple.active {
+  background-color: purple;
+  color: white;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1em;
+  margin: 0 1em;
+  > div {
+    border: 1px solid;
+    padding: 2em;
+    text-align: center;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 2px rgba(0, 0, 0, 0.3);
+    color: white;
+    font-weight: bolder;
+    font-size: 1rem;
+  }
+  > div:hover {
+    transform: translateY(-3px);
+  }
+}
+
+.project-card.hidden {
+  display: none;
+}
+
+.red-project {
+  background: linear-gradient(135deg, #ff4444 0%, #cc0000 100%);
+}
+
+.blue-project {
+  background: linear-gradient(135deg, #4488ff 0%, #0044cc 100%);
+}
+
+.green-project {
+  background: linear-gradient(135deg, #44ff88 0%, #00cc44 100%);
+}
+
+.purple-project {
+  background: linear-gradient(135deg, #aa44ff 0%, #6600cc 100%);
+}
+
+@media (max-width: 768px) {
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+}
